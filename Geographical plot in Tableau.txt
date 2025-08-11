@@ -1,0 +1,11 @@
+Geographical plot in Tableau
+
+Open the Tableau tool and connect a dataset into it. Drag and drop the one sheet of the connected dataset. Click on sheet1 to open the tableau worksheet. On clicking Sheet1 you will get whole dataset attributes on the left side and a worksheet for work.
+To draw a geographical map you have to select a minimum of two attributes (one in row and one in column) by drag and drop then select the chart option as map.
+Sheet1
+It plots geographical plot which shows the country wise sum of quantity.
+Sheet2
+It plots the graph between sum of qty -Continuous (green pill)vs year where year is treated as continuous field (green pill)so that it cant be break down. Then , mark by color of country and mark by label of country.
+Sheet3
+It is just the modification of sheet1. I have added background layers to the map. Sum of quantity mark by label and size. Country mark by detail and color. Country code mark by label.
+Longitude and Latitude generated field are dragged on column and rows respectively.
